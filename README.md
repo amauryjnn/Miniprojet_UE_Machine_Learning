@@ -116,6 +116,9 @@ Amaury : AI used for debugging and for the tests on the functions as well as the
 Anthony: AI was used as a support tool to clarify some theoretical concepts of the course before implementing them, for debugging and for writing tests on some functions, and to help with the wording of the documentation and comments.
 
 
+Lucas : AI was used to write code comments and descriptions, assist with debugging and syntax when needed, and clarify key concepts.
+
+
 ## Data sources
 
 - **Spambase**: M. Hopkins, E. Reeber, G. Forman and J. Suermondt (1999),
